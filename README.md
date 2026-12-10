@@ -1,8 +1,15 @@
-## 💻 Coding Profiles
+<h1 align="center">Hiii , I'm Noor...</h1>
+<h3 align="center">Final-Year AI & ML Engineering Student | Aspiring Developer</h3>
+<p align="center">
+  Passionate about Artificial Intelligence, Machine Learning,
+  Software Development, and Problem Solving.
+<p>
 
-- **LeetCode:** [View My LeetCode Profile](https://leetcode.com/u/noorrhasan/)
-- **Linkedin:** [Visit My Linkedin Profile](https://www.linkedin.com/in/noorhasan123)
-- **GitHub:** [Explore My Projects](https://github.com/noorhasann)
+### 🔗 Connect With Me
+- 🌐 [Portfolio](https://noorhasan-portfolio.vercel.app/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/noorhasan123)
+- 🧩 [LeetCode](https://leetcode.com/u/noorrhasan/)
+
 <!--
 **noorhasann/noorhasann** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
