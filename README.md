@@ -1,5 +1,8 @@
-## Hi there 👋
+## 💻 Coding Profiles
 
+- **LeetCode:** [View My LeetCode Profile](https://leetcode.com/u/noorrhasan/)
+- **Linkedin:** [Visit My Linkedin Profile](https://www.linkedin.com/in/noorhasan123)
+- **GitHub:** [Explore My Projects](https://github.com/noorhasann)
 <!--
 **noorhasann/noorhasann** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
